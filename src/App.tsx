@@ -10,7 +10,7 @@ import StudentView from "./components/StudentView";
 import QuestionResultsView from "./components/QuestionResultsView";
 import QuestionSkillsView from "./components/QuestionSkillsView";
 import SkillsAccuracyView from "./components/SkillsAccuracyView";
-import { RefreshCw, LayoutDashboard, School, Users, User, AlertCircle, Database, Sparkles, SlidersHorizontal, BarChart3 } from "lucide-react";
+import { RefreshCw, LayoutDashboard, School, Users, User, Database, Sparkles, SlidersHorizontal, BarChart3 } from "lucide-react";
 
 import localSkillsData from "./skills_data.json";
 
