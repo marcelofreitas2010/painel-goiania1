@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Painel da Avaliação de Percurso (1º Semestre de 2026)",
+  "description": "Dashboard interativo para análise de participação e desempenho da Avaliação de Percurso 2026 da rede municipal de Goiânia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
